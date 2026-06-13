@@ -161,7 +161,7 @@ Recommended artifact format:
 ### 1. Clone the repository
 
 ```bash
-git clone <>
+git clone https://github.com/Rocnarx/churn-prediction-api
 cd churn-prediction-api
 ```
 
